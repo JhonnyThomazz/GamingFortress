@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Kings&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #000000;
+    color: #7b5bc5;
+}
+nav{
+    background-color: rgb(0, 0, 0);
+    color:rgb(158, 0, 0);
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-family: "Kings", cursive;
+    border-style: groove;
+    border-color: rgb(255, 0, 0);
+}
+.intro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: row-reverse; 
+}
+.introText{
+    font-size: 30px;
+    width: 950px;
+    padding: 10px;
+    border-style: groove;
+    border-color: rgb(255, 0, 0);
+}
+.Gaming01{
+    width: 800px;
+    padding-left: 100px;
+    padding-top: 45px;
+}
+.DOOM{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: row-reverse; 
+    margin-top: 150px;
+    background-color: rgb(255, 0, 0);
+    color: rgb(0, 0, 0);
+    font-size: 3rem;
+}
+.DOOMMAIN{
+    background-color: black;
+    padding-left: 774px;
+    padding-right: 774px;
+    border-style: groove;
+    border-color: rgb(255, 0, 0);
+}
+.DOOMLOGO{
+    width: 350px;
+}
+.DOOMTEXT{
+    font-size: 30px;
+    text-align: center;
+    flex-wrap: wrap;
+    width: 500px;
+    font-weight: bold;
+    padding-left: 10px;
+}
+.DOOMVID{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:850px;
+    height: auto;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+}
+.MAINLOGO{
+    margin: 10px;
+}
+.MESSAGE{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+
